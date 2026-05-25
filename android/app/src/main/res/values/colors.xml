@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0A0A0F</color>
+    <color name="surface">#13131A</color>
+    <color name="surface_variant">#1C1C26</color>
+    <color name="primary">#00E5CC</color>
+    <color name="secondary">#7C4DFF</color>
+    <color name="recording_red">#FF3D3D</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8A8A9A</color>
+    <color name="border">#2A2A3A</color>
+</resources>

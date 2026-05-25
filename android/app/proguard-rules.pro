@@ -1,0 +1,7 @@
+-keep class com.android.billingclient.** { *; }
+-keep class com.dualframe.pro.core.billing.** { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keep public class * extends java.lang.Exception
+-keep class com.google.firebase.** { *; }
+-dontwarn com.google.firebase.**
